@@ -1,0 +1,162 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+ENV/
+env/
+.venv
+env.bak/
+venv.bak/
+env/bin/
+env/lib/
+env/Scripts/
+
+# IDE and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.project
+.pydevproject
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+*.ipynb
+
+# Testing
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Data and Models (Large files)
+data/
+*.csv
+*.xlsx
+*.xls
+models/
+*.h5
+*.pkl
+*.pickle
+*.joblib
+saved_models/
+checkpoints/
+weights/
+
+# Output Files
+output/
+results/
+logs/
+*.log
+predictions/
+forecasts/
+reports/
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# OS-specific
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary Files
+*.tmp
+*.bak
+*.swp
+*~
+.temp/
+temp/
+
+# Large Files
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# MacOS
+.AppleDouble
+.LSOverride
+*.localized
+
+# Windows
+$RECYCLE.BIN/
+desktop.ini
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# ML/Deep Learning Project-specific
+state_dict.pth
+model_weights.pt
+*.pth
+*.pt
+wandb/
+mlruns/
+.hydra/
+
+# TensorFlow/Keras
+*.pb
+saved_model/
+tf_logs/
+tensorboard_logs/
+
+# Documentation
+site/
+docs/_build/
+
+# Dependencies
+Pipfile.lock
+poetry.lock
+
+# Media Files
+*.mp4
+*.avi
+*.mov
+*.jpg
+*.png
+*.gif
